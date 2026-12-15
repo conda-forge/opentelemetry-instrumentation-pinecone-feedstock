@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-pinecone
-  version: "0.64.0"
+  version: "0.64.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_pinecone-${{ version }}.tar.gz
-  sha256: e81a11fa000b6b42182fa9669050d0468803112ac62469b2a83be54aa01d175e
+  sha256: 0715500e7fb5173fce8d6258119f7a15a6313e091d46ac997915529ddef69fcd
 
 build:
   number: 0
